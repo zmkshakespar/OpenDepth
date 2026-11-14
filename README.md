@@ -4,9 +4,9 @@ Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimatio
 
 ACM Multimedia 2026. Mengke Zhang (Project Leader), Tianyi Yang, Xinzhuo Li, and Anlong Ming.
 
-**[Project page](https://zmkshakespar.github.io/OpenDepth/) · [Paper](https://zmkshakespar.github.io/OpenDepth/assets/OpenDepth.pdf)**
+**[Project page](https://zmkshakespar.github.io/OpenDepth/) · [Paper](https://zmkshakespar.github.io/OpenDepth/assets/OpenDepth.pdf) · [arXiv](https://arxiv.org/abs/2610.17610)**
 
-This first source release contains **training, inference, and evaluation**. It retains the research model and its required `modules/` and `library/` dependencies, without the image-editing UI, dataset archives, training logs, or model weights. The arXiv link is pending.
+This first source release contains **training, inference, and evaluation**. It retains the research model and its required `modules/` and `library/` dependencies, without the image-editing UI, dataset archives, training logs, or model weights.
 
 ## Environment and model files
 
